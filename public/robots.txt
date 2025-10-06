@@ -1,0 +1,11 @@
+# Taxi Pollo - Robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://taxipollo.com/sitemap.xml
+
+# Disallow admin (future)
+# User-agent: *
+# Disallow: /admin/
